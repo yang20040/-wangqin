@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>王钦 | 我喜欢你</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <main class="page">
+      <section class="hero" aria-label="告白首页">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+
+        <nav class="topbar" aria-label="页面导航">
+          <span class="brand">For Wang Qin</span>
+          <button class="icon-button" id="musicToggle" type="button" aria-label="切换音乐氛围">
+            <span class="music-bars" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+          </button>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">A quiet confession</p>
+          <h1>王钦</h1>
+          <p class="lead">从遇见你的那一刻起，世界开始有了特别的光。</p>
+
+          <div class="actions">
+            <button class="primary-button" id="openLetter" type="button">
+              <span>打开这封信</span>
+            </button>
+            <button class="ghost-button" id="sendSignal" type="button">
+              <span>发送心动信号</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="orbit" aria-hidden="true">
+          <span style="--i: 0"></span>
+          <span style="--i: 1"></span>
+          <span style="--i: 2"></span>
+          <span style="--i: 3"></span>
+          <span style="--i: 4"></span>
+          <span style="--i: 5"></span>
+        </div>
+
+        <button class="scroll-cue" id="scrollStory" type="button" aria-label="查看故事">
+          <span></span>
+        </button>
+      </section>
+
+      <section class="signal-page" id="signalPage" aria-label="心动信号页面">
+        <div class="signal-timeline" aria-hidden="true">
+          <span class="timeline-heart">♥</span>
+          <i></i><i></i><i></i><i></i>
+        </div>
+
+        <div class="heart-constellation" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <span class="petal petal-one" aria-hidden="true"></span>
+        <span class="petal petal-two" aria-hidden="true"></span>
+        <span class="petal petal-three" aria-hidden="true"></span>
+
+        <div class="signal-copy">
+          <h2>王钦</h2>
+          <div class="signal-rule">
+            <span></span>
+            <i>♡</i>
+            <span></span>
+          </div>
+          <p class="signal-love">· ♥ 我 喜 欢 你 ♥ ·</p>
+          <p class="signal-subtitle">从 遇 见 你 的 那 一 刻 起</p>
+        </div>
+
+        <div class="rose-bouquet" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="glass-rose" aria-hidden="true">
+          <div class="glass-dome">
+            <span class="rose-head"></span>
+            <span class="rose-stem"></span>
+            <span class="rose-leaf leaf-one"></span>
+            <span class="rose-leaf leaf-two"></span>
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="dome-base"></div>
+        </div>
+
+        <button class="signal-home" id="signalHome" type="button" aria-label="回到主页面">
+          <span>♡</span>
+        </button>
+      </section>
+
+      <section class="story" id="story" aria-label="告白内容">
+        <div class="story-inner">
+          <p class="section-kicker">Why you</p>
+          <h2>我喜欢你，不是一时兴起。</h2>
+          <div class="moments">
+            <article>
+              <span>01</span>
+              <h3>因为你出现时</h3>
+              <p>普通的一天，也会被我悄悄记很久。</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>因为想到你时</h3>
+              <p>心里会有一束很安静、却很亮的光。</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>因为我想把未来</h3>
+              <p>认真地、温柔地，写进与你有关的每一天。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="letter" id="letterDialog" aria-labelledby="letterTitle">
+      <button class="close-button" id="closeLetter" type="button" aria-label="关闭">×</button>
+      <p class="section-kicker">To 王钦</p>
+      <h2 id="letterTitle">我喜欢你</h2>
+      <p>
+        有些话想了很久，还是想亲口告诉你。你是我在人群里会第一眼寻找的人，
+        也是我在安静时刻最想分享的人。
+      </p>
+      <p>
+        如果可以，我想认真走近你，陪你看更多风景，也把每一个平凡日子过得值得纪念。
+      </p>
+      <button class="primary-button full" id="acceptButton" type="button">回到主页面</button>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">心动信号已送达</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
